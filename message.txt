@@ -1,2 +1,1 @@
-change from main
-change from feature branch
+message from main branch message from feature branch
